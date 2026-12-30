@@ -9,6 +9,14 @@
   const KEY = "introduction-of-ai-lang";
   const html = document.documentElement;
 
+  // The comments iframe may load after the reader has already chosen a language.
+  function localizeComments(frame) {
+    frame?.contentWindow?.postMessage({ giscus: { setConfig: { lang: html.lang } } }, "https://giscus.app");
+  }
+  document.addEventListener("load", (event) => {
+    if (event.target.matches?.("iframe.giscus-frame")) localizeComments(event.target);
+  }, true);
+
   function stored() {
     try {
       const v = localStorage.getItem(KEY);
@@ -21,6 +29,7 @@
   function apply(lang) {
     html.dataset.lang = lang;
     html.lang = lang;
+    localizeComments(document.querySelector("iframe.giscus-frame"));
     const title = html.dataset["title" + (lang === "ko" ? "Ko" : "En")];
     if (title) document.title = title;
     document.querySelectorAll("[data-set-lang]").forEach((b) => {

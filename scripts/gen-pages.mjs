@@ -290,6 +290,7 @@ ${topbar("", null)}
       <div class="hero-actions">
         <a class="btn primary" href="${first.id}/">${biText({ en: "Start with Chapter 1", ko: "1장부터 시작하기" })}</a>
         <a class="btn" href="#${data.parts[0].id}">${biText({ en: "Browse the chapters", ko: "목차 보기" })}</a>
+        <a class="btn" href="#discussion">${biText({ en: "Discussion", ko: "토론" })}</a>
       </div>
       <p class="hero-stats">${biText(readyCount === chapters.length ? {
         en: `7 parts · ${chapters.length} chapters · ${pictureCount} pictures · ${exampleCount} examples · Colab notebooks in English and Korean`,
@@ -326,6 +327,16 @@ ${topbar("", null)}
 
   <main class="list" id="chapters">
 ${parts}  </main>
+  <section class="part" id="discussion" aria-labelledby="discussion-title">
+    <h2 id="discussion-title">${biText({ en: "Project discussion", ko: "프로젝트 토론" })}</h2>
+    <p><a href="https://github.com/${esc(repo)}/discussions">${biText({ en: "Open GitHub Discussions", ko: "GitHub에서 토론 보기" })}</a></p>
+    <script src="https://giscus.app/client.js"
+            data-repo="${esc(repo)}" data-repo-id="${esc(data.site.giscus.repoId)}"
+            data-category="${esc(data.site.giscus.category)}" data-category-id="${esc(data.site.giscus.categoryId)}"
+            data-mapping="specific" data-term="Project discussion" data-strict="1"
+            data-theme="preferred_color_scheme" data-lang="en" data-loading="lazy"
+            crossorigin="anonymous" async></script>
+  </section>
 ${footer("")}
   </div>
 </body>

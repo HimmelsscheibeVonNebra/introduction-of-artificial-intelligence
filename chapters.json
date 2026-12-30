@@ -1,7 +1,12 @@
 {
   "site": {
     "repo": "himmelsscheibevonnebra/introduction-of-artificial-intelligence",
-    "branch": "main"
+    "branch": "main",
+    "giscus": {
+      "repoId": "R_kgDOWMOHSA",
+      "category": "Announcements",
+      "categoryId": "DIC_kwDOWMOHSM4DNjU7"
+    }
   },
   "parts": [
     {
