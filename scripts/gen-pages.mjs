@@ -501,12 +501,12 @@ ${footer(root)}
 }
 
 function notFound() {
-  return `${head("/introduction-of-ai/", "Not found · Introduction to AI", "찾을 수 없음 · 인공지능 개론")}
+  return `${head("/introduction-of-artificial-intelligence/", "Not found · Introduction to AI", "찾을 수 없음 · 인공지능 개론")}
 <body>
-${topbar("/introduction-of-ai/", null)}
+${topbar("/introduction-of-artificial-intelligence/", null)}
   <div class="page">
     <header class="page-head"><h1>${biText({ en: "Page not found", ko: "페이지를 찾을 수 없습니다" })}</h1>
-    <p><a href="/introduction-of-ai/">${biText({ en: "Back to the chapter list", ko: "목차로 돌아가기" })}</a></p></header>
+    <p><a href="/introduction-of-artificial-intelligence/">${biText({ en: "Back to the chapter list", ko: "목차로 돌아가기" })}</a></p></header>
   </div>
 </body>
 </html>

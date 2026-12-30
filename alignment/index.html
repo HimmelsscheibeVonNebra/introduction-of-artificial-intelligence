@@ -602,7 +602,7 @@
       <article class="example" id="ex-reward_model">
         <div class="example-head">
           <h3><span lang="en">A reward model from pairwise preferences</span><span lang="ko">쌍별 선호로 만드는 보상 모델</span><code lang="en">reward_model.py</code><code lang="ko">reward_model.ko.py</code></h3>
-          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/alignment/examples/reward_model.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/alignment/examples/reward_model.ko.py">소스</a></span>
+          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/alignment/examples/reward_model.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/alignment/examples/reward_model.ko.py">소스</a></span>
           <p><span lang="en">The sigmoid turns reward gaps into preference probabilities; a reward model is fitted to 4,000 simulated comparisons, and then a wrong but long answer out-scores a short correct one.</span><span lang="ko">시그모이드가 보상 차이를 선호 확률로 바꾸는 것을 보고, 가상의 비교 4,000개로 보상 모델을 맞춘 뒤, 틀렸지만 긴 답이 짧고 정확한 답보다 높은 점수를 받는 것을 확인한다.</span></p>
         </div>
 
@@ -808,7 +808,7 @@ long, wrong   : learned reward  5.65   what we wanted  1.45</pre>
       <article class="example" id="ex-sft_dpo">
         <div class="example-head">
           <h3><span lang="en">From base model to assistant: SFT, then DPO</span><span lang="ko">기본 모델에서 도우미로: SFT, 그다음 DPO</span><code lang="en">sft_dpo.py</code><code lang="ko">sft_dpo.ko.py</code></h3>
-          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/alignment/examples/sft_dpo.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/alignment/examples/sft_dpo.ko.py">소스</a></span>
+          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/alignment/examples/sft_dpo.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/alignment/examples/sft_dpo.ko.py">소스</a></span>
           <p><span lang="en">A toy policy small enough to print every probability: SFT copies the demonstrations, the DPO loss is computed by hand for one pair, DPO learns to refuse harmful requests, and β controls the drift.</span><span lang="ko">모든 확률을 출력할 수 있는 장난감 정책. SFT는 시연을 그대로 따르고, 선호 쌍 하나의 DPO 손실을 손으로 계산해 본 뒤, DPO가 해로운 요청을 거절하는 법을 배우며, β가 움직이는 정도를 정한다.</span></p>
         </div>
 
@@ -1108,7 +1108,7 @@ beta 2.0: KL from SFT  0.50   P(refuse | harmful) 0.75   P(concise | question) 0
       <article class="example" id="ex-lora">
         <div class="example-head">
           <h3><span lang="en">LoRA: fine-tuning a fraction of the parameters</span><span lang="ko">LoRA: 매개변수의 일부만 파인튜닝하기</span><code lang="en">lora.py</code><code lang="ko">lora.ko.py</code></h3>
-          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/alignment/examples/lora.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/alignment/examples/lora.ko.py">소스</a></span>
+          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/alignment/examples/lora.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/alignment/examples/lora.ko.py">소스</a></span>
           <p><span lang="en">A rank-1 change built by hand from one column and one row, then full fine-tuning against LoRA of rank 1–16 on a 256 × 256 layer: rank 4 matches the task with 3% of the trainable numbers.</span><span lang="ko">열 하나와 행 하나로 랭크 1 변화를 손으로 만들어 본 뒤, 256 × 256 층에서 전체 파인튜닝과 랭크 1–16의 LoRA를 비교한다. 랭크 4가 학습 숫자 3%로 과제에 맞는다.</span></p>
         </div>
 
@@ -1311,8 +1311,8 @@ LoRA rank 16:       8,192 trainable numbers (12.5%)   test MSE 0.0004</pre>
     <aside class="chapter-side">
       <section class="card">
         <h2><span lang="en">Practice</span><span lang="ko">실습</span></h2>
-        <a class="btn primary" lang="en" href="https://colab.research.google.com/github/himmelsscheibevonnebra/introduction-of-ai/blob/main/notebooks/en/38-alignment.ipynb">Open in Colab</a><a class="btn primary" lang="ko" href="https://colab.research.google.com/github/himmelsscheibevonnebra/introduction-of-ai/blob/main/notebooks/ko/38-alignment.ipynb">Colab에서 열기</a>
-        <a class="btn" lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/notebooks/en/38-alignment.ipynb">View notebook</a><a class="btn" lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/notebooks/ko/38-alignment.ipynb">노트북 보기</a>
+        <a class="btn primary" lang="en" href="https://colab.research.google.com/github/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/notebooks/en/38-alignment.ipynb">Open in Colab</a><a class="btn primary" lang="ko" href="https://colab.research.google.com/github/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/notebooks/ko/38-alignment.ipynb">Colab에서 열기</a>
+        <a class="btn" lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/notebooks/en/38-alignment.ipynb">View notebook</a><a class="btn" lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/notebooks/ko/38-alignment.ipynb">노트북 보기</a>
         <p><span lang="en">The notebook contains every example on this page. Run it top to bottom, then change something and predict the result before you run it again.</span><span lang="ko">노트북에 이 페이지의 모든 예제가 들어 있습니다. 위에서부터 실행한 뒤, 무언가를 바꾸고 결과를 먼저 예측한 다음 다시 실행해 보세요.</span></p>
       </section>
       <section class="card chapter-toc">
@@ -1336,7 +1336,7 @@ LoRA rank 16:       8,192 trainable numbers (12.5%)   test MSE 0.0004</pre>
   <div class="page-head-top" style="margin-top:32px"><nav class="pager" aria-label="Previous / next chapter"><a href="../pretraining/" title="Building LLMs I: Data and Pretraining">← <span lang="en">Ch. 37</span><span lang="ko">37장</span></a><a href="../serving/" title="LLM Inference and Serving"><span lang="en">Ch. 39</span><span lang="ko">39장</span> →</a></nav></div>
   <footer class="site-foot">
     <span lang="en">Introduction to Artificial Intelligence · Department of Computer Software, International College, Konkuk University</span><span lang="ko">인공지능 개론 · 건국대학교 국제대학 컴퓨터소프트웨어학과</span>
-    · <a href="https://github.com/himmelsscheibevonnebra/introduction-of-ai">GitHub</a>
+    · <a href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence">GitHub</a>
   </footer>
   </div>
 </body>

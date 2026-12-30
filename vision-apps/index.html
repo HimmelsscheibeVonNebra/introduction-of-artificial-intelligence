@@ -517,7 +517,7 @@
       <article class="example" id="ex-architecture_ideas">
         <div class="example-head">
           <h3><span lang="en">Two ideas behind famous CNNs</span><span lang="ko">유명한 CNN의 두 가지 아이디어</span><code lang="en">architecture_ideas.py</code><code lang="ko">architecture_ideas.ko.py</code></h3>
-          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/vision-apps/examples/architecture_ideas.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/vision-apps/examples/architecture_ideas.ko.py">소스</a></span>
+          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/vision-apps/examples/architecture_ideas.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/vision-apps/examples/architecture_ideas.ko.py">소스</a></span>
           <p><span lang="en">VGG's idea in numbers (two 3×3 layers use 18,432 weights, one 5×5 layer 25,600, and both see a 5×5 square) and ResNet's idea measured (the gradient through 60 plain layers is about 1e-16, with skip connections it does not vanish).</span><span lang="ko">VGG의 아이디어를 숫자로(3×3 층 두 개는 가중치 18,432개, 5×5 층 하나는 25,600개이고 둘 다 5×5 영역을 본다), ResNet의 아이디어를 측정으로(기본형 60층을 지난 기울기는 약 1e-16이지만 건너뛰기 연결이 있으면 사라지지 않는다).</span></p>
         </div>
 
@@ -725,7 +725,7 @@ size of d(output)/d(input), averaged over 20 random networks
       <article class="example" id="ex-transfer_digits">
         <div class="example-head">
           <h3><span lang="en">Transfer learning on digits</span><span lang="ko">숫자로 해 보는 전이 학습</span><code lang="en">transfer_digits.py</code><code lang="ko">transfer_digits.ko.py</code></h3>
-          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/vision-apps/examples/transfer_digits.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/vision-apps/examples/transfer_digits.ko.py">소스</a></span>
+          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/vision-apps/examples/transfer_digits.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/vision-apps/examples/transfer_digits.ko.py">소스</a></span>
           <p><span lang="en">Learn digits 0–4 from plenty of moved pictures, then recognise 5–9 from 1 to 10 labelled pictures per digit. Four plans are compared (scratch, random frozen filters, pretrained frozen, pretrained fine-tuned) on centred and off-centre test pictures, averaged over six random picks.</span><span lang="ko">옮긴 그림이 많은 숫자 0–4를 배우고, 숫자마다 이름표 붙은 그림 1~10장으로 5–9를 알아봅니다. 처음부터 학습, 무작위 고정 필터, 사전 학습 고정, 사전 학습 미세 조정의 네 방법을 가운데 그림과 벗어난 그림에서 비교하고, 무작위 선택 여섯 번의 평균을 냅니다.</span></p>
         </div>
 
@@ -1113,7 +1113,7 @@ pictures per digit           from scratch random filters, frozen     pretrained,
       <article class="example" id="ex-boxes_iou">
         <div class="example-head">
           <h3><span lang="en">Detection boxes: IoU and non-maximum suppression</span><span lang="ko">탐지 상자: IoU와 비최댓값 억제</span><code lang="en">boxes_iou.py</code><code lang="ko">boxes_iou.ko.py</code></h3>
-          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/vision-apps/examples/boxes_iou.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/vision-apps/examples/boxes_iou.ko.py">소스</a></span>
+          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/vision-apps/examples/boxes_iou.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/vision-apps/examples/boxes_iou.ko.py">소스</a></span>
           <p><span lang="en">IoU worked out by hand for two boxes (4 / 28 = 0.1429), then six guesses around a cat and a dog are cleaned up by non-maximum suppression and a score threshold, with a picture before and after.</span><span lang="ko">상자 두 개의 IoU를 손으로 계산하고(4 / 28 = 0.1429), 고양이와 개 둘레의 추측 여섯 개를 비최댓값 억제와 점수 기준으로 정리하며, 정리 전후의 그림을 그립니다.</span></p>
         </div>
 
@@ -1395,8 +1395,8 @@ after also dropping scores below 0.5: [0, 3]
     <aside class="chapter-side">
       <section class="card">
         <h2><span lang="en">Practice</span><span lang="ko">실습</span></h2>
-        <a class="btn primary" lang="en" href="https://colab.research.google.com/github/himmelsscheibevonnebra/introduction-of-ai/blob/main/notebooks/en/27-vision-apps.ipynb">Open in Colab</a><a class="btn primary" lang="ko" href="https://colab.research.google.com/github/himmelsscheibevonnebra/introduction-of-ai/blob/main/notebooks/ko/27-vision-apps.ipynb">Colab에서 열기</a>
-        <a class="btn" lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/notebooks/en/27-vision-apps.ipynb">View notebook</a><a class="btn" lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/notebooks/ko/27-vision-apps.ipynb">노트북 보기</a>
+        <a class="btn primary" lang="en" href="https://colab.research.google.com/github/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/notebooks/en/27-vision-apps.ipynb">Open in Colab</a><a class="btn primary" lang="ko" href="https://colab.research.google.com/github/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/notebooks/ko/27-vision-apps.ipynb">Colab에서 열기</a>
+        <a class="btn" lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/notebooks/en/27-vision-apps.ipynb">View notebook</a><a class="btn" lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/notebooks/ko/27-vision-apps.ipynb">노트북 보기</a>
         <p><span lang="en">The notebook contains every example on this page. Run it top to bottom, then change something and predict the result before you run it again.</span><span lang="ko">노트북에 이 페이지의 모든 예제가 들어 있습니다. 위에서부터 실행한 뒤, 무언가를 바꾸고 결과를 먼저 예측한 다음 다시 실행해 보세요.</span></p>
       </section>
       <section class="card chapter-toc">
@@ -1416,7 +1416,7 @@ after also dropping scores below 0.5: [0, 3]
   <div class="page-head-top" style="margin-top:32px"><nav class="pager" aria-label="Previous / next chapter"><a href="../vision/" title="Convolution and CNNs">← <span lang="en">Ch. 26</span><span lang="ko">26장</span></a><a href="../sequences/" title="RNNs and LSTMs"><span lang="en">Ch. 28</span><span lang="ko">28장</span> →</a></nav></div>
   <footer class="site-foot">
     <span lang="en">Introduction to Artificial Intelligence · Department of Computer Software, International College, Konkuk University</span><span lang="ko">인공지능 개론 · 건국대학교 국제대학 컴퓨터소프트웨어학과</span>
-    · <a href="https://github.com/himmelsscheibevonnebra/introduction-of-ai">GitHub</a>
+    · <a href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence">GitHub</a>
   </footer>
   </div>
 </body>

@@ -578,7 +578,7 @@
       <article class="example" id="ex-roofline">
         <div class="example-head">
           <h3><span lang="en">Memory-bound or compute-bound? A roofline on your machine</span><span lang="ko">메모리 제약인가 연산 제약인가? 내 컴퓨터의 루프라인</span><code lang="en">roofline.py</code><code lang="ko">roofline.ko.py</code></h3>
-          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/ai-systems/examples/roofline.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/ai-systems/examples/roofline.ko.py">소스</a></span>
+          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/ai-systems/examples/roofline.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/ai-systems/examples/roofline.ko.py">소스</a></span>
           <p><span lang="en">Arithmetic intensity worked out by hand for a vector add and a 2 × 2 matrix product, then timings of vector addition, matrix multiplication of growing size and three number formats, drawn on a roofline plot.</span><span lang="ko">벡터 덧셈과 2 × 2 행렬 곱의 산술 강도를 손으로 계산하고, 벡터 덧셈, 크기를 키워 가는 행렬 곱, 세 가지 수 형식의 시간을 잰 뒤 루프라인 그림으로 그립니다.</span></p>
         </div>
 
@@ -863,7 +863,7 @@ saved roofline.png</pre>
       <article class="example" id="ex-edge_quantization">
         <div class="example-head">
           <h3><span lang="en">Fewer bits per weight: quantisation for small devices</span><span lang="ko">비트를 줄이기: 작은 기기를 위한 양자화</span><code lang="en">edge_quantization.py</code><code lang="ko">edge_quantization.ko.py</code></h3>
-          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/ai-systems/examples/edge_quantization.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/ai-systems/examples/edge_quantization.ko.py">소스</a></span>
+          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/ai-systems/examples/edge_quantization.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/ai-systems/examples/edge_quantization.ko.py">소스</a></span>
           <p><span lang="en">Four weights rounded to 8-bit and 4-bit integers by hand, the same method on a random layer at 8, 4 and 2 bits with the error in its output, and the memory of a 7-billion-parameter model in four number formats.</span><span lang="ko">가중치 네 개를 손으로 8비트와 4비트 정수로 반올림하고, 같은 방법을 무작위 층에 8, 4, 2비트로 적용해 출력의 오차를 재고, 70억 파라미터 모델의 메모리를 네 가지 수 형식으로 계산합니다.</span></p>
         </div>
 
@@ -1040,7 +1040,7 @@ bits  bytes per weight  mean weight error  output error
       <article class="example" id="ex-data_parallel_memory">
         <div class="example-head">
           <h3><span lang="en">Data parallelism, memory and the cost of training</span><span lang="ko">데이터 병렬화, 메모리, 그리고 학습 비용</span><code lang="en">data_parallel_memory.py</code><code lang="ko">data_parallel_memory.ko.py</code></h3>
-          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/ai-systems/examples/data_parallel_memory.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/ai-systems/examples/data_parallel_memory.ko.py">소스</a></span>
+          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/ai-systems/examples/data_parallel_memory.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/ai-systems/examples/data_parallel_memory.ko.py">소스</a></span>
           <p><span lang="en">Averaging gradients over workers by hand and with four simulated workers; memory for training, inference and the KV cache; and compute, energy and cost from 6·N·D under labelled assumptions.</span><span lang="ko">워커별 기울기의 평균을 손으로, 그리고 가상의 워커 네 개로 확인합니다. 이어서 학습, 추론, KV 캐시 메모리를 계산하고, 표시한 가정 아래 6·N·D로 연산량, 에너지, 비용을 구합니다.</span></p>
         </div>
 
@@ -1310,8 +1310,8 @@ KV cache, 32 layers, d_model 4096, 4,096 tokens, batch 8: 17.2 GB
     <aside class="chapter-side">
       <section class="card">
         <h2><span lang="en">Practice</span><span lang="ko">실습</span></h2>
-        <a class="btn primary" lang="en" href="https://colab.research.google.com/github/himmelsscheibevonnebra/introduction-of-ai/blob/main/notebooks/en/48-ai-systems.ipynb">Open in Colab</a><a class="btn primary" lang="ko" href="https://colab.research.google.com/github/himmelsscheibevonnebra/introduction-of-ai/blob/main/notebooks/ko/48-ai-systems.ipynb">Colab에서 열기</a>
-        <a class="btn" lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/notebooks/en/48-ai-systems.ipynb">View notebook</a><a class="btn" lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/notebooks/ko/48-ai-systems.ipynb">노트북 보기</a>
+        <a class="btn primary" lang="en" href="https://colab.research.google.com/github/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/notebooks/en/48-ai-systems.ipynb">Open in Colab</a><a class="btn primary" lang="ko" href="https://colab.research.google.com/github/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/notebooks/ko/48-ai-systems.ipynb">Colab에서 열기</a>
+        <a class="btn" lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/notebooks/en/48-ai-systems.ipynb">View notebook</a><a class="btn" lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/notebooks/ko/48-ai-systems.ipynb">노트북 보기</a>
         <p><span lang="en">The notebook contains every example on this page. Run it top to bottom, then change something and predict the result before you run it again.</span><span lang="ko">노트북에 이 페이지의 모든 예제가 들어 있습니다. 위에서부터 실행한 뒤, 무언가를 바꾸고 결과를 먼저 예측한 다음 다시 실행해 보세요.</span></p>
       </section>
       <section class="card chapter-toc">
@@ -1331,7 +1331,7 @@ KV cache, 32 layers, d_model 4096, 4,096 tokens, batch 8: 17.2 GB
   <div class="page-head-top" style="margin-top:32px"><nav class="pager" aria-label="Previous / next chapter"><a href="../robot-control/" title="Planning, Control and ROS 2">← <span lang="en">Ch. 47</span><span lang="ko">47장</span></a><a href="../eval-trust/" title="Trustworthy Evaluation"><span lang="en">Ch. 49</span><span lang="ko">49장</span> →</a></nav></div>
   <footer class="site-foot">
     <span lang="en">Introduction to Artificial Intelligence · Department of Computer Software, International College, Konkuk University</span><span lang="ko">인공지능 개론 · 건국대학교 국제대학 컴퓨터소프트웨어학과</span>
-    · <a href="https://github.com/himmelsscheibevonnebra/introduction-of-ai">GitHub</a>
+    · <a href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence">GitHub</a>
   </footer>
   </div>
 </body>

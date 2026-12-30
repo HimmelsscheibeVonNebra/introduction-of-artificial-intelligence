@@ -519,7 +519,7 @@
       <article class="example" id="ex-kalman_1d">
         <div class="example-head">
           <h3><span lang="en">A robot in a corridor: blending two guesses</span><span lang="ko">복도의 로봇: 두 추측 섞기</span><code lang="en">kalman_1d.py</code><code lang="ko">kalman_1d.ko.py</code></h3>
-          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/robotics/examples/kalman_1d.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/robotics/examples/kalman_1d.ko.py">소스</a></span>
+          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/robotics/examples/kalman_1d.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/robotics/examples/kalman_1d.ko.py">소스</a></span>
           <p><span lang="en">Wheels drift but are smooth; a distance sensor does not drift but jumps around. A one-dimensional Kalman filter blends them, and the first steps are printed so every number can be checked by hand.</span><span lang="ko">바퀴는 매끄럽지만 어긋나고, 거리 센서는 어긋나지 않지만 튑니다. 1차원 칼만 필터가 둘을 섞는 과정을 처음 몇 걸음 출력해서 모든 숫자를 손으로 확인할 수 있게 했습니다.</span></p>
         </div>
 
@@ -761,7 +761,7 @@ Kalman filter   mean error 0.11 m, final error 0.18 m</pre>
       <article class="example" id="ex-localization">
         <div class="example-head">
           <h3><span lang="en">Where am I? Dead reckoning vs two filters</span><span lang="ko">나는 어디에 있는가? 추측 항법 대 두 필터</span><code lang="en">localization.py</code><code lang="ko">localization.ko.py</code></h3>
-          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/robotics/examples/localization.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/robotics/examples/localization.ko.py">소스</a></span>
+          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/robotics/examples/localization.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/robotics/examples/localization.ko.py">소스</a></span>
           <p><span lang="en">A robot drives two laps in a 10 m room. Compare three guesses of its position (wheels only, a Kalman filter and a particle filter) and see that blending the wheels with four beacon distances keeps the error small.</span><span lang="ko">로봇이 10 m 방에서 두 바퀴를 돕니다. 위치의 세 가지 추측(바퀴만, 칼만 필터, 파티클 필터)을 비교해, 바퀴와 비콘 거리 네 개를 섞으면 오차가 작게 유지되는 것을 봅니다.</span></p>
         </div>
 
@@ -1065,7 +1065,7 @@ particle filter     : mean error 0.07 m, final error 0.02 m
       <article class="example" id="ex-occupancy_grid">
         <div class="example-head">
           <h3><span lang="en">Building a map: an occupancy grid</span><span lang="ko">지도 만들기: 점유 격자</span><code lang="en">occupancy_grid.py</code><code lang="ko">occupancy_grid.ko.py</code></h3>
-          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/robotics/examples/occupancy_grid.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/robotics/examples/occupancy_grid.ko.py">소스</a></span>
+          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/robotics/examples/occupancy_grid.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/robotics/examples/occupancy_grid.ko.py">소스</a></span>
           <p><span lang="en">A robot measures distances in an unknown room and lets every beam vote on which cells are free and which are occupied. The map is built twice, once from true positions and once from drifting ones, to show why SLAM is needed.</span><span lang="ko">로봇이 알 수 없는 방에서 거리를 재고, 빔 하나하나가 어느 칸이 비었고 어느 칸이 막혔는지 투표합니다. 지도를 진짜 위치와 어긋나는 위치로 두 번 만들어 SLAM이 필요한 이유를 보여 줍니다.</span></p>
         </div>
 
@@ -1408,8 +1408,8 @@ map from drifting positions occupied  250, free 1906, unknown  344, matches the 
     <aside class="chapter-side">
       <section class="card">
         <h2><span lang="en">Practice</span><span lang="ko">실습</span></h2>
-        <a class="btn primary" lang="en" href="https://colab.research.google.com/github/himmelsscheibevonnebra/introduction-of-ai/blob/main/notebooks/en/46-robotics.ipynb">Open in Colab</a><a class="btn primary" lang="ko" href="https://colab.research.google.com/github/himmelsscheibevonnebra/introduction-of-ai/blob/main/notebooks/ko/46-robotics.ipynb">Colab에서 열기</a>
-        <a class="btn" lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/notebooks/en/46-robotics.ipynb">View notebook</a><a class="btn" lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/notebooks/ko/46-robotics.ipynb">노트북 보기</a>
+        <a class="btn primary" lang="en" href="https://colab.research.google.com/github/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/notebooks/en/46-robotics.ipynb">Open in Colab</a><a class="btn primary" lang="ko" href="https://colab.research.google.com/github/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/notebooks/ko/46-robotics.ipynb">Colab에서 열기</a>
+        <a class="btn" lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/notebooks/en/46-robotics.ipynb">View notebook</a><a class="btn" lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/notebooks/ko/46-robotics.ipynb">노트북 보기</a>
         <p><span lang="en">The notebook contains every example on this page. Run it top to bottom, then change something and predict the result before you run it again.</span><span lang="ko">노트북에 이 페이지의 모든 예제가 들어 있습니다. 위에서부터 실행한 뒤, 무언가를 바꾸고 결과를 먼저 예측한 다음 다시 실행해 보세요.</span></p>
       </section>
       <section class="card chapter-toc">
@@ -1429,7 +1429,7 @@ map from drifting positions occupied  250, free 1906, unknown  344, matches the 
   <div class="page-head-top" style="margin-top:32px"><nav class="pager" aria-label="Previous / next chapter"><a href="../deep-rl/" title="Deep Reinforcement Learning">← <span lang="en">Ch. 45</span><span lang="ko">45장</span></a><a href="../robot-control/" title="Planning, Control and ROS 2"><span lang="en">Ch. 47</span><span lang="ko">47장</span> →</a></nav></div>
   <footer class="site-foot">
     <span lang="en">Introduction to Artificial Intelligence · Department of Computer Software, International College, Konkuk University</span><span lang="ko">인공지능 개론 · 건국대학교 국제대학 컴퓨터소프트웨어학과</span>
-    · <a href="https://github.com/himmelsscheibevonnebra/introduction-of-ai">GitHub</a>
+    · <a href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence">GitHub</a>
   </footer>
   </div>
 </body>

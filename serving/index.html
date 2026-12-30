@@ -625,7 +625,7 @@
       <article class="example" id="ex-sampling">
         <div class="example-head">
           <h3><span lang="en">Greedy, temperature, top-k and top-p</span><span lang="ko">탐욕, 온도, top-k, top-p</span><code lang="en">sampling.py</code><code lang="ko">sampling.ko.py</code></h3>
-          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/serving/examples/sampling.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/serving/examples/sampling.ko.py">소스</a></span>
+          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/serving/examples/sampling.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/serving/examples/sampling.ko.py">소스</a></span>
           <p><span lang="en">Softmax with temperature on three words by hand, a tiny word model, and 20 texts per decoding rule: greedy loops, high temperature drifts, top-k and top-p balance the two.</span><span lang="ko">단어 세 개로 온도가 있는 소프트맥스를 손으로 계산하고, 작은 단어 모델을 만든 뒤, 디코딩 규칙마다 글 20개를 만든다. 탐욕은 반복하고, 높은 온도는 흐트러지며, top-k와 top-p는 균형을 잡는다.</span></p>
         </div>
 
@@ -942,7 +942,7 @@ top-p p=0.9   distinct bigrams 0.80, 20/20 different texts
       <article class="example" id="ex-kv_cache">
         <div class="example-head">
           <h3><span lang="en">The KV cache, prefill and decode</span><span lang="ko">KV 캐시, prefill과 decode</span><code lang="en">kv_cache.py</code><code lang="ko">kv_cache.ko.py</code></h3>
-          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/serving/examples/kv_cache.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/serving/examples/kv_cache.ko.py">소스</a></span>
+          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/serving/examples/kv_cache.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/serving/examples/kv_cache.ko.py">소스</a></span>
           <p><span lang="en">Count the work with and without a cache by hand, then time a small decoder both ways, and compute how big the cache gets for long contexts.</span><span lang="ko">캐시가 있을 때와 없을 때의 일의 양을 손으로 세고, 작은 디코더로 두 방식의 시간을 재고, 긴 문맥에서 캐시가 얼마나 커지는지 계산한다.</span></p>
         </div>
 
@@ -1303,7 +1303,7 @@ an illustrative 32-layer model with width 4096, fp16:
       <article class="example" id="ex-quantization">
         <div class="example-head">
           <h3><span lang="en">Quantisation to 8, 4 and fewer bits</span><span lang="ko">8비트, 4비트, 그 이하로의 양자화</span><code lang="en">quantization.py</code><code lang="ko">quantization.ko.py</code></h3>
-          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/serving/examples/quantization.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/serving/examples/quantization.ko.py">소스</a></span>
+          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/serving/examples/quantization.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/serving/examples/quantization.ko.py">소스</a></span>
           <p><span lang="en">Round five weights to 4-bit integers by hand, compare per-tensor and per-channel scales on weights with outliers, test a classifier from int8 down to int2, and see the memory of a 7B model.</span><span lang="ko">가중치 다섯 개를 손으로 4비트 정수로 반올림하고, 이상치가 있는 가중치에서 행렬 단위와 채널 단위 스케일을 비교하고, int8에서 int2까지 분류기를 시험하고, 7B 모델의 메모리를 본다.</span></p>
         </div>
 
@@ -1557,8 +1557,8 @@ weight memory for a 7-billion-parameter model:
     <aside class="chapter-side">
       <section class="card">
         <h2><span lang="en">Practice</span><span lang="ko">실습</span></h2>
-        <a class="btn primary" lang="en" href="https://colab.research.google.com/github/himmelsscheibevonnebra/introduction-of-ai/blob/main/notebooks/en/39-serving.ipynb">Open in Colab</a><a class="btn primary" lang="ko" href="https://colab.research.google.com/github/himmelsscheibevonnebra/introduction-of-ai/blob/main/notebooks/ko/39-serving.ipynb">Colab에서 열기</a>
-        <a class="btn" lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/notebooks/en/39-serving.ipynb">View notebook</a><a class="btn" lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/notebooks/ko/39-serving.ipynb">노트북 보기</a>
+        <a class="btn primary" lang="en" href="https://colab.research.google.com/github/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/notebooks/en/39-serving.ipynb">Open in Colab</a><a class="btn primary" lang="ko" href="https://colab.research.google.com/github/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/notebooks/ko/39-serving.ipynb">Colab에서 열기</a>
+        <a class="btn" lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/notebooks/en/39-serving.ipynb">View notebook</a><a class="btn" lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/notebooks/ko/39-serving.ipynb">노트북 보기</a>
         <p><span lang="en">The notebook contains every example on this page. Run it top to bottom, then change something and predict the result before you run it again.</span><span lang="ko">노트북에 이 페이지의 모든 예제가 들어 있습니다. 위에서부터 실행한 뒤, 무언가를 바꾸고 결과를 먼저 예측한 다음 다시 실행해 보세요.</span></p>
       </section>
       <section class="card chapter-toc">
@@ -1582,7 +1582,7 @@ weight memory for a 7-billion-parameter model:
   <div class="page-head-top" style="margin-top:32px"><nav class="pager" aria-label="Previous / next chapter"><a href="../alignment/" title="Building LLMs II: Fine-tuning and Alignment">← <span lang="en">Ch. 38</span><span lang="ko">38장</span></a><a href="../prompting/" title="Prompts and Context Design"><span lang="en">Ch. 40</span><span lang="ko">40장</span> →</a></nav></div>
   <footer class="site-foot">
     <span lang="en">Introduction to Artificial Intelligence · Department of Computer Software, International College, Konkuk University</span><span lang="ko">인공지능 개론 · 건국대학교 국제대학 컴퓨터소프트웨어학과</span>
-    · <a href="https://github.com/himmelsscheibevonnebra/introduction-of-ai">GitHub</a>
+    · <a href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence">GitHub</a>
   </footer>
   </div>
 </body>

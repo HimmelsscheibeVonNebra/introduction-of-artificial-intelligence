@@ -576,7 +576,7 @@
       <article class="example" id="ex-xor_backprop">
         <div class="example-head">
           <h3><span lang="en">Backpropagation by hand: from loss functions to XOR</span><span lang="ko">손으로 하는 역전파: 손실 함수에서 XOR까지</span><code lang="en">xor_backprop.py</code><code lang="ko">xor_backprop.ko.py</code></h3>
-          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/backprop/examples/xor_backprop.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/backprop/examples/xor_backprop.ko.py">소스</a></span>
+          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/backprop/examples/xor_backprop.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/backprop/examples/xor_backprop.ko.py">소스</a></span>
           <p><span lang="en">Squared error and cross-entropy on small numbers, a four-node calculation differentiated backwards by hand and checked numerically, then a network with one hidden layer that learns XOR with hand-written backpropagation and a gradient check on every weight.</span><span lang="ko">작은 숫자로 보는 제곱 오차와 교차 엔트로피, 노드 네 개짜리 계산을 손으로 거꾸로 미분하고 수치로 확인하기, 그리고 손으로 짠 역전파로 XOR을 배우는 은닉층 하나짜리 신경망과 모든 가중치의 기울기 확인.</span></p>
         </div>
 
@@ -894,7 +894,7 @@ hidden representation (one row per input):
       <article class="example" id="ex-two_layer_net">
         <div class="example-head">
           <h3><span lang="en">A two-layer network built from layers</span><span lang="ko">계층으로 쌓은 2층 신경망</span><code lang="en">two_layer_net.py</code><code lang="ko">two_layer_net.ko.py</code></h3>
-          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/backprop/examples/two_layer_net.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/backprop/examples/two_layer_net.ko.py">소스</a></span>
+          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/backprop/examples/two_layer_net.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/backprop/examples/two_layer_net.ko.py">소스</a></span>
           <p><span lang="en">Affine, ReLU and SoftmaxWithLoss classes, each with forward() and backward(), stacked into a network and trained with mini-batch SGD on handwritten digits: 96.7% test accuracy.</span><span lang="ko">forward()와 backward()를 가진 Affine, ReLU, SoftmaxWithLoss 클래스를 쌓은 신경망을 손글씨 숫자에서 미니배치 SGD로 학습한다. 테스트 정확도 96.7%.</span></p>
         </div>
 
@@ -1188,7 +1188,7 @@ epoch 30  loss 0.076  train acc 0.990  test acc 0.967
       <article class="example" id="ex-mini_autograd">
         <div class="example-head">
           <h3><span lang="en">A tiny autograd framework</span><span lang="ko">작은 자동 미분 프레임워크</span><code lang="en">mini_autograd.py</code><code lang="ko">mini_autograd.ko.py</code></h3>
-          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/backprop/examples/mini_autograd.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/content/backprop/examples/mini_autograd.ko.py">소스</a></span>
+          <span class="example-links"><a lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/backprop/examples/mini_autograd.py">Source</a><a lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/content/backprop/examples/mini_autograd.ko.py">소스</a></span>
           <p><span lang="en">Variables and Functions that record a graph while the code runs, a reverse-order backward pass, a straight line fitted with it, and, as an optional extra, second derivatives for Newton's method.</span><span lang="ko">코드가 실행되는 동안 그래프를 기록하는 Variable과 Function, 역순 역전파, 그것으로 맞추는 직선, 그리고 선택 사항으로 뉴턴 방법을 위한 이계도함수.</span></p>
         </div>
 
@@ -1601,8 +1601,8 @@ minimum at x = 1 (where f'(x) = 4x^3 - 4x = 0 and f''(1) = 8 &gt; 0)</pre>
     <aside class="chapter-side">
       <section class="card">
         <h2><span lang="en">Practice</span><span lang="ko">실습</span></h2>
-        <a class="btn primary" lang="en" href="https://colab.research.google.com/github/himmelsscheibevonnebra/introduction-of-ai/blob/main/notebooks/en/23-backprop.ipynb">Open in Colab</a><a class="btn primary" lang="ko" href="https://colab.research.google.com/github/himmelsscheibevonnebra/introduction-of-ai/blob/main/notebooks/ko/23-backprop.ipynb">Colab에서 열기</a>
-        <a class="btn" lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/notebooks/en/23-backprop.ipynb">View notebook</a><a class="btn" lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-ai/blob/main/notebooks/ko/23-backprop.ipynb">노트북 보기</a>
+        <a class="btn primary" lang="en" href="https://colab.research.google.com/github/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/notebooks/en/23-backprop.ipynb">Open in Colab</a><a class="btn primary" lang="ko" href="https://colab.research.google.com/github/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/notebooks/ko/23-backprop.ipynb">Colab에서 열기</a>
+        <a class="btn" lang="en" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/notebooks/en/23-backprop.ipynb">View notebook</a><a class="btn" lang="ko" href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence/blob/main/notebooks/ko/23-backprop.ipynb">노트북 보기</a>
         <p><span lang="en">The notebook contains every example on this page. Run it top to bottom, then change something and predict the result before you run it again.</span><span lang="ko">노트북에 이 페이지의 모든 예제가 들어 있습니다. 위에서부터 실행한 뒤, 무언가를 바꾸고 결과를 먼저 예측한 다음 다시 실행해 보세요.</span></p>
       </section>
       <section class="card chapter-toc">
@@ -1626,7 +1626,7 @@ minimum at x = 1 (where f'(x) = 4x^3 - 4x = 0 and f''(1) = 8 &gt; 0)</pre>
   <div class="page-head-top" style="margin-top:32px"><nav class="pager" aria-label="Previous / next chapter"><a href="../neural-nets/" title="Perceptrons and Activation Functions">← <span lang="en">Ch. 22</span><span lang="ko">22장</span></a><a href="../training/" title="Optimizers and Initialization"><span lang="en">Ch. 24</span><span lang="ko">24장</span> →</a></nav></div>
   <footer class="site-foot">
     <span lang="en">Introduction to Artificial Intelligence · Department of Computer Software, International College, Konkuk University</span><span lang="ko">인공지능 개론 · 건국대학교 국제대학 컴퓨터소프트웨어학과</span>
-    · <a href="https://github.com/himmelsscheibevonnebra/introduction-of-ai">GitHub</a>
+    · <a href="https://github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence">GitHub</a>
   </footer>
   </div>
 </body>

@@ -1,7 +1,7 @@
 # Introduction to AI — 인공지능 개론
 
 A bilingual (English / 한국어) online course in 7 parts and 53 chapters for complete beginners, published with GitHub Pages:
-<https://himmelsscheibevonnebra.github.io/introduction-of-ai/>
+<https://himmelsscheibevonnebra.github.io/introduction-of-artificial-intelligence/>
 
 영어/한국어 온라인 강의 사이트입니다. 7부 53장으로 되어 있고, 프로그래밍과 수학을 처음 배우는 학생을 기준으로 썼습니다. GitHub Pages로 배포합니다. 강의 노트는 사이트에서 읽고, 예제는 장마다 있는 Colab 노트북(한국어·영어 각각)으로 실행합니다. 페이지 구조와 디자인은 [Python Lab](https://himmelsscheibevonnebra.github.io/python-lab/)을 따릅니다 (브라우저 안 가상 머신은 없음).
 
@@ -68,11 +68,11 @@ css/style.css, js/lang.js       스타일과 언어 전환 (Python Lab에서 가
 ## 배포
 
 ```bash
-gh repo create himmelsscheibevonnebra/introduction-of-ai --public --source . --push
-gh api -X POST repos/himmelsscheibevonnebra/introduction-of-ai/pages -f "source[branch]=main" -f "source[path]=/"
+gh repo create himmelsscheibevonnebra/introduction-of-artificial-intelligence --public --source . --push
+gh api -X POST repos/himmelsscheibevonnebra/introduction-of-artificial-intelligence/pages -f "source[branch]=main" -f "source[path]=/"
 ```
 
-Colab 버튼은 `github.com/himmelsscheibevonnebra/introduction-of-ai`의 `main` 브랜치에 있는 노트북을 엽니다 (`chapters.json`의 `site`에서 바꿀 수 있음). 페이지의 언어에 맞는 노트북(`notebooks/ko/` 또는 `notebooks/en/`)이 열립니다.
+Colab 버튼은 `github.com/himmelsscheibevonnebra/introduction-of-artificial-intelligence`의 `main` 브랜치에 있는 노트북을 엽니다 (`chapters.json`의 `site`에서 바꿀 수 있음). 페이지의 언어에 맞는 노트북(`notebooks/ko/` 또는 `notebooks/en/`)이 열립니다.
 
 ## 진행 상황
 
