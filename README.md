@@ -1,4 +1,4 @@
-# Introduction to AI — 인공지능 개론
+# Introduction to Artificial Intelligence — 인공지능 개론
 
 A bilingual (English / 한국어) online course in 7 parts and 53 chapters for complete beginners, published with GitHub Pages:
 <https://himmelsscheibevonnebra.github.io/introduction-of-artificial-intelligence/>

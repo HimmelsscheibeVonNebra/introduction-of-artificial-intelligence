@@ -214,7 +214,7 @@ function topbar(root, current) {
   }
   return `  <div class="topbar">
     <div class="topbar-inner">
-      <a class="brand" href="${root}index.html"><span class="logo" aria-hidden="true">AI</span><span>Introduction to AI</span></a>
+      <a class="brand" href="${root}index.html"><span class="logo" aria-hidden="true">AI</span><span>Introduction to Artificial Intelligence</span></a>
       <details class="toc">
         <summary>${summary}<span class="toc-caret" aria-hidden="true">▾</span></summary>
         <ol class="toc-menu">
@@ -275,7 +275,7 @@ ${cards}    </div>
   }
 
   const first = chapters[0];
-  return `${head("", "Introduction to AI", "인공지능 개론")}
+  return `${head("", "Introduction to Artificial Intelligence", "인공지능 개론")}
 <body>
 ${topbar("", null)}
   <div class="page">
@@ -480,7 +480,7 @@ ${notes}
     </section>`;
   }
 
-  const titleEn = `${pad(ch.num)}. ${ch.title.en} · Introduction to AI`;
+  const titleEn = `${pad(ch.num)}. ${ch.title.en} · Introduction to Artificial Intelligence`;
   const titleKo = `${pad(ch.num)}. ${ch.title.ko} · 인공지능 개론`;
   return `${head(root, titleEn, titleKo)}
 <body>
@@ -512,7 +512,7 @@ ${footer(root)}
 }
 
 function notFound() {
-  return `${head("/introduction-of-artificial-intelligence/", "Not found · Introduction to AI", "찾을 수 없음 · 인공지능 개론")}
+  return `${head("/introduction-of-artificial-intelligence/", "Not found · Introduction to Artificial Intelligence", "찾을 수 없음 · 인공지능 개론")}
 <body>
 ${topbar("/introduction-of-artificial-intelligence/", null)}
   <div class="page">
